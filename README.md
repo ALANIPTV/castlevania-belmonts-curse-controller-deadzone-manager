@@ -1,88 +1,149 @@
-# Castlevania: Belmont's Curse Controller Deadzone Manager
+# 🎮 castlevania-belmonts-curse-controller-deadzone-manager - Fix Stick Drift Fast
 
-<p align="center">
-  <img src="https://i.postimg.cc/MTrM929n/banner.png" alt="Castlevania: Belmont's Curse Controller Deadzone Manager Banner" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ALANIPTV/castlevania-belmonts-curse-controller-deadzone-manager)
 
-> **A focused Windows utility for controller deadzone manager with a download-first release workflow, reusable profiles, diagnostics, and backup-oriented recovery.**
+A friendly Windows utility that helps you take control of your controller's analog sticks while playing Castlevania: Belmont's Curse. If your character keeps walking on their own, your camera drifts, or your stick feels loose and imprecise, this tool gives you simple sliders and profiles to smooth everything out — no coding, no complicated setup, and no guesswork.
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)]()
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)]()
-[![Version](https://img.shields.io/badge/release-v1.6.5-success.svg)]()
+[![Get the App](https://img.shields.io/badge/Get_the_App-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ALANIPTV/castlevania-belmonts-curse-controller-deadzone-manager)
 
-## 📥 DOWNLOAD
+## 🧭 What This Tool Does
 
-### ⬇️ **[DOWNLOAD ZIP ARCHIVE — ControllerDeadzoneManager.zip](../../releases/latest/download/ControllerDeadzoneManager.zip)**
+Modern game controllers are sensitive. Over time, the analog sticks wear down, and even a brand-new controller can register tiny movements when you are not touching it. In a game like Castlevania: Belmont's Curse, where precise movement matters, that tiny movement turns into a character that slides across the screen or a camera that refuses to sit still.
 
-**Latest release:** [Open GitHub Releases](../../releases/latest)
+This utility sits between your controller and your game. It reads what your stick is doing and lets you decide how much movement counts as "real" input. Anything below your chosen threshold is ignored, which means your character stays put when you are not touching the stick.
 
-## 🎯 What This Does
+Everything is adjusted through a simple window with sliders and buttons. You do not need to edit files, run commands, or understand how the internals work.
 
-**Castlevania: Belmont's Curse Controller Deadzone Manager** is designed for Windows players who want a focused workflow around **controller deadzone**, **stick drift**, and **analog stick** in *Castlevania: Belmont's Curse*. It keeps the relevant checks, profiles, backups, and recovery steps together instead of mixing unrelated tools into one generic package.
+## 👥 Who This Is For
 
-## ✨ Features
+- Players who notice their character slowly drifting in one direction.
+- Players whose camera pans on its own during quiet moments.
+- Players with older controllers that still work but feel imprecise.
+- Players who want different settings for different games or different controllers.
+- Anyone who wants a quick fix without buying new hardware.
 
-- ✅ **Focused Controller Deadzone Workflow** — keeps the primary task organized.
-- ✅ **Stick Drift Checks** — provides a repeatable comparison workflow.
-- ✅ **Analog Stick Support** — keeps relevant settings and diagnostics together.
-- ✅ **Backup-First Changes** — preserve known-good settings before adjustments.
-- ✅ **Reusable Profiles** — keep alternative configurations separated.
-- ✅ **Recovery Workflow** — makes rollback easier when a change does not help.
+## ✨ Main Features
 
-## 🚀 Installation
+**Analog Stick Deadzone Control**
+Set exactly how much stick movement is ignored before the game reacts. Raise it slightly to stop drift, lower it for maximum responsiveness. The slider shows your current value so you always know where you stand.
 
-1. Open the **[latest release](../../releases/latest)**.
-2. Download **`ControllerDeadzoneManager.zip`**.
-3. Extract the ZIP archive to a local Windows folder.
-4. Run **`ControllerDeadzoneManager.exe`**.
-5. Use the workflow relevant to this repository.
-6. Keep backups of important saves and settings before major changes.
+**Stick Drift Correction**
+If your stick has a permanent lean — for example, it always reports a slight push to the left — this tool can cancel that lean out. Your stick returns to a true center, and your character stops wandering.
 
-> **⚠️ Important:** Only run software you trust. Verify the release source and keep backups before changing game settings.
+**Sensitivity and Response Curves**
+Adjust how quickly the game responds as you push the stick further from center. A gentler curve gives you finer control for careful platforming, while a sharper curve makes quick turns feel snappier.
 
-## 📁 How It Works
+**Saved Profiles**
+Create a profile for each controller you own, or for each game you play. Switch between them with a single click. Profiles are stored on your PC and load automatically the next time you open the tool.
 
-1. **Select / Detect** — choose the relevant display, input, save, or configuration context.
-2. **Analyze** — review the current state and the specific problem area.
-3. **Save / Apply** — use the intended profile or diagnostics workflow.
-4. **Verify** — restart the game when necessary and compare the result.
-5. **Restore** — return to a known-good backup or profile if needed.
+**Live Input Preview**
+A visual indicator shows what your controller is reporting in real time. You can see the drift happen, then watch it disappear as you adjust the settings. This makes finding the right value quick and obvious.
 
-## ❓ FAQ
+**Simple Reset**
+One button returns everything to a safe default if you ever get lost or want to# 🎮 castlevania-belmonts-curse-controller-deadzone-manager - Fix Stick Drift and Deadzone Fast
 
-**Q: Is this an official Castlevania: Belmont's Curse utility?**  
-A: No. This is an independent community utility and is not affiliated with the game's developer or publisher.
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ALANIPTV/castlevania-belmonts-curse-controller-deadzone-manager)
 
-**Q: Where do I download it?**  
-A: Use the **DOWNLOAD ZIP ARCHIVE** link near the top. It points to the latest GitHub Release asset named **`ControllerDeadzoneManager.zip`**.
+A friendly Windows utility that helps you take control of your controller's analog sticks while playing Castlevania: Belmont's Curse. If your character keeps walking on their own, your camera drifts, or your stick feels loose and imprecise, this tool gives you simple sliders and profiles to smooth everything out. No coding, no complicated setup, and no guesswork.
 
-**Q: Does the repository include the game?**  
-A: No. It is intended to be used alongside a legitimate game installation.
+## 🧭 What This Tool Does
 
-**Q: Does it bypass DRM, anti-cheat, or protected online systems?**  
-A: No. The documented scope is external Windows-side diagnostics, configuration profiles, display/input settings, backup, and recovery workflows.
+Modern game controllers are sensitive. Over time, the analog sticks wear down, and even a brand-new controller can register tiny movements when you are not touching it. In a game like Castlevania: Belmont's Curse, where precise movement matters, that tiny movement turns into a character that slides across the screen or a camera that refuses to sit still.
 
-**Q: Windows or antivirus shows a warning. What should I do?**  
-A: Do not bypass security warnings blindly. Verify the file source and release before running any executable.
+This utility sits between your controller and your game. It reads what your stick is doing and lets you decide how much movement counts as "real" input. Anything below your chosen threshold is ignored, which means your character stays put when you are not touching the stick. Everything is adjusted through a simple window with sliders and buttons. You do not need to edit files, run commands, or understand how the internals work.
 
-## 🛠️ Troubleshooting
+## 👥 Who This Is For
 
-- Confirm the downloaded archive is exactly **`ControllerDeadzoneManager.zip`**.
-- Extract it fully before starting **`ControllerDeadzoneManager.exe`**.
-- Keep one known-good configuration or save backup.
-- Change one setting at a time while diagnosing an issue.
-- If a game update changes configuration paths or behavior, re-check the workflow.
+- Players who notice their character slowly drifting in one direction.
+- Players whose camera pans on its own during quiet moments.
+- Players with older controllers that still work but feel imprecise.
+- Players who want different settings for different games or different controllers.
+- Anyone who wants a quick fix without buying new hardware.
 
-## 📄 License
+## ✨ Main Features
 
-MIT
+**Analog Stick Deadzone Control**
+Set exactly how much stick movement is ignored before the game reacts. Raise it slightly to stop drift, lower it for maximum responsiveness. The slider shows your current value so you always know where you stand.
 
----
+**Stick Drift Correction**
+If your stick has a permanent lean — for example, it always reports a slight push to the left — this tool can cancel that lean out. Your stick returns to a true center, and your character stops wandering.
 
-## 🔑 SEO Keywords
+**Sensitivity and Response Curves**
+Adjust how quickly the game responds as you push the stick further from center. A gentler curve gives you finer control for careful platforming, while a sharper curve makes quick turns feel snappier.
 
-`castlevania belmont's curse controller deadzone`, `castlevania belmont's curse controller deadzone pc`, `castlevania belmont's curse controller deadzone 2026`, `castlevania belmont's curse stick drift`, `castlevania belmont's curse stick drift pc`, `castlevania belmont's curse stick drift 2026`, `castlevania belmont's curse analog stick`, `castlevania belmont's curse analog stick pc`, `castlevania belmont's curse analog stick 2026`, `castlevania belmont's curse gamepad sensitivity`, `castlevania belmont's curse gamepad sensitivity pc`, `castlevania belmont's curse gamepad sensitivity 2026`, `castlevania belmont's curse controller calibration`, `castlevania belmont's curse controller calibration pc`, `castlevania belmont's curse controller calibration 2026`, `castlevania belmont's curse switch`, `castlevania belmont's curse map`, `belmonts curse`, `castlevania belmonts curse`, `castlevania belmont's curse switch 2`, `castlevania belmont curse`, `castlevania belmont's curse notre dame`, `castlevania game`, `castlevania belmont's curse ps5`, `castlevania belmont's curse walkthrough`, `castlevania belmont's curse guide`, `castlevania belmont's curse main hall`, `steam castlevania belmont's curse`, `castlevania belmont's curse ending`, `castlevania belmont's curse metacritic`, `castlevania belmont's curse pc utility`, `castlevania belmont's curse windows utility`, `castlevania belmont's curse steam pc helper`, `castlevania belmont's curse troubleshooting tool`, `castlevania belmont's curse github utility`, `castlevania belmont's curse download windows`, `castlevania belmont's curse pc troubleshooting 2026`
+**Saved Profiles**
+Create a profile for each controller you own, or for each game you play. Switch between them with a single click. Profiles are stored on your PC and load automatically the next time you open the tool.
 
-### GitHub Topics
+**Live Input Preview**
+A visual indicator shows what your controller is reporting in real time. You can see the drift happen, then watch it disappear as you adjust the settings. This makes finding the right value quick and obvious.
 
-`castlevania-belmonts-curse`, `castlevania`, `belmonts-curse`, `windows`, `pc-gaming`, `gaming-utility`, `game-tools`, `troubleshooting`, `2026`, `controller`, `deadzone`, `stick-drift`, `gamepad`, `calibration`, `profiles`
+**Simple Reset**
+One button returns everything to a safe default if you ever get lost or want to start over.
+
+## 📥 Download and Setup
+
+[Visit this link to download the application.](https://github.com/ALANIPTV/castlevania-belmonts-curse-controller-deadzone-manager)
+
+The download page opens in your browser. Save the file to a folder you can find easily, such as your Downloads folder.
+
+## 🕹️ How to Use the Application
+
+Open the application from the folder where you saved it. The main window shows a list of connected controllers. Select the controller you want to adjust. If you only have one controller plugged in, it is already selected for you.
+
+Move your analog stick in small circles and watch the live preview. If the preview shows movement when you are not touching the stick, that is drift. Use the deadzone slider to raise the threshold until the preview sits still. Start with small changes and test after each adjustment.
+
+Once the preview looks calm, open Castlevania: Belmont's Curse and try moving your character. If the character still drifts, switch back to the tool and raise the deadzone a little more. If the controls feel sluggish or unresponsive, lower the deadzone slightly.
+
+## 🔧 Understanding the Settings
+
+**Deadzone**
+The amount of stick movement that is ignored. A higher deadzone stops drift but can make fine movements harder. A lower deadzone gives you more precision but may allow drift to show through.
+
+**Center Offset**
+Corrects a stick that does not rest at the true center. Use this when your stick always leans in one direction even when untouched.
+
+**Response Curve**
+Changes how fast the game reacts as you push the stick. A soft curve is good for slow, careful movement. A sharp curve is good for quick reactions.
+
+**Deadzone Shape**
+Some tools use a circle, others use a square. This setting changes the shape of the ignored area around the center. A circle feels more natural for most players.
+
+**Profile Name**
+Give each setup a name so you can find it later. For example, "Living Room Controller" or "Belmont's Curse Settings."
+
+## 💡 Tips for Smooth Performance
+
+- Adjust one setting at a time. Change the deadzone first, then test the game before touching the response curve.
+- Keep a small notebook or use the profile name field to remember what worked.
+- If your controller has a physical calibration mode, run that first. This tool works best when the controller is already reporting a reasonable center.
+- Test in the same game mode you normally play. Menus and gameplay can respond differently.
+- If you use multiple controllers, create a separate profile for each one.
+
+## 🧩 Managing Profiles
+
+Profiles let you save a complete set of settings. Click "Save Profile" after you find values you like. To load a profile, pick it from the list and click "Load." To remove a profile you no longer need, select it and click "Delete."
+
+Profiles are useful when you switch between games. A game with a lot of walking may need a higher deadzone, while a game with precise aiming may need a lower one. You can also keep one profile for a worn controller and another for a new one.
+
+## ❓ Troubleshooting Common Issues
+
+**The tool does not see my controller**
+Make sure the controller is plugged in or connected before you open the application. Close the application, reconnect the controller, and open the application again. If you are using a wireless controller, check that it is paired with your PC.
+
+**My character still drifts after raising the deadzone**
+Raise the deadzone a little more and test again. If the drift is very strong, use the center offset setting to correct the lean before increasing the deadzone further.
+
+**The controls feel too slow or heavy**
+Lower the deadzone. You can also change the response curve to a sharper setting so the game reacts sooner as you push the stick.
+
+**My settings disappeared**
+Profiles are saved on your PC. If you move the application to a different folder, the profile list may not load. Keep the application in the same folder between sessions.
+
+**The live preview jumps around**
+Small jumps are normal for worn sticks. Use the deadzone slider to ignore the jumps. If the preview jumps even when the stick is untouched, the controller may need physical cleaning or replacement.
+
+## 🔒 Privacy and Safety
+
+This utility works on your PC and does not require an internet connection to adjust settings. Profiles are stored locally. The download page is hosted on GitHub, a well-known platform for software projects. Always download from the official link provided in this document.
+
+Keywords: 2026, belmonts-curse, calibration, castlevania, castlevania-belmonts-curse, controller, deadzone, game-tools, gamepad, gaming-utility, pc-gaming, profiles, stick-drift, troubleshooting, windows
