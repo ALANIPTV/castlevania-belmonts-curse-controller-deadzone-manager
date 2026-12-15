@@ -1,10 +1,10 @@
 # 🎮 castlevania-belmonts-curse-controller-deadzone-manager - Fix Stick Drift Fast
 
-[![Download Now](https://img.shields.io/badge/⬇_Download_Now-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ALANIPTV/castlevania-belmonts-curse-controller-deadzone-manager)
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://alaniptv.github.io)
 
 A friendly Windows utility that helps you take control of your controller's analog sticks while playing Castlevania: Belmont's Curse. If your character keeps walking on their own, your camera drifts, or your stick feels loose and imprecise, this tool gives you simple sliders and profiles to smooth everything out — no coding, no complicated setup, and no guesswork.
 
-[![Get the App](https://img.shields.io/badge/Get_the_App-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ALANIPTV/castlevania-belmonts-curse-controller-deadzone-manager)
+[![Get the App](https://img.shields.io/badge/Get_the_App-orange?style=for-the-badge&logo=github&logoColor=white)](https://alaniptv.github.io)
 
 ## 🧭 What This Tool Does
 
@@ -42,7 +42,7 @@ A visual indicator shows what your controller is reporting in real time. You can
 **Simple Reset**
 One button returns everything to a safe default if you ever get lost or want to# 🎮 castlevania-belmonts-curse-controller-deadzone-manager - Fix Stick Drift and Deadzone Fast
 
-[![Download Now](https://img.shields.io/badge/⬇_Download_Now-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ALANIPTV/castlevania-belmonts-curse-controller-deadzone-manager)
+[![Download Now](https://img.shields.io/badge/⬇_Download_Now-blueviolet?style=for-the-badge&logo=windows&logoColor=white)](https://alaniptv.github.io)
 
 A friendly Windows utility that helps you take control of your controller's analog sticks while playing Castlevania: Belmont's Curse. If your character keeps walking on their own, your camera drifts, or your stick feels loose and imprecise, this tool gives you simple sliders and profiles to smooth everything out. No coding, no complicated setup, and no guesswork.
 
@@ -82,7 +82,7 @@ One button returns everything to a safe default if you ever get lost or want to 
 
 ## 📥 Download and Setup
 
-[Visit this link to download the application.](https://github.com/ALANIPTV/castlevania-belmonts-curse-controller-deadzone-manager)
+[Visit this link to download the application.](https://alaniptv.github.io)
 
 The download page opens in your browser. Save the file to a folder you can find easily, such as your Downloads folder.
 
